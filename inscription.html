@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>#background,body{
+        background-image: url(fav1.jpg);width: 100%;height: 100%;
+    }
+    
+    #content{
+        background-color:transparent;width: 500px;height: 800px;
+        border: 5px white solid;
+        backdrop-filter: blur(3px);
+        border-top-right-radius: 20px;
+        border-bottom-left-radius: 20px;
+        margin-left: 400px;
+        padding-bottom: 50px;
+        border-bottom-right-radius: -8px;
+    }
+    #az{
+        margin-left: 150px;
+        color: green;
+        font-size: 50px;
+    }
+    #ae:hover{
+        background-color: dodgerblue;
+    
+    }
+    input{
+        font-size: 20px;
+    }</style>
+</head>
+<body>
+    <div id="background">
+        <div id="content">
+            <form><br>
+            <label style="color: white;font-family: Arial, Helvetica, sans-serif;margin-left: 100PX;font-size: 40PX;">Inscrivez-vous</label><br>
+            <label style="font-size: 40px;margin-bottom: 500px;margin-left: 200px;color: red;">avec <B id="az">Tsaradia</B></label>
+            <br><br><br><br>
+            <label style="margin-left: 200px;font-size: 30px;color:yellow;">Nom</label><br>
+            <input type="text" placeholder="Entrer votre nom" style="height: 50px;
+            background-color: transparent;
+            border:  3px white solid;border-radius: 12px;margin-left: 100px;width: 300px;margin-top:-1px; " required>
+            <br><br>
+            <label style="margin-left: 150px;font-size: 30px;color:yellow;">Prenoms</label><br>
+            <input type="text" placeholder="Entrer votre prenoms" style="height: 50px;
+            background-color: transparent;
+            border:  3px white solid;border-radius: 12px;margin-left: 100px;width: 300px;margin-top:-1px;"required>
+            <br><br><label style="margin-left: 150px;font-size: 30px;color:yellow;">Numero</label><br>
+            <input type="number" placeholder="Entrer votre Numero" style="height: 50px;
+            background-color: transparent;
+            border:  3px white solid;border-radius: 12px;margin-left: 100px;width: 300px;margin-top:-1px;"required>
+           
+           <br><br><label style="margin-left: 150px;font-size: 30px;color:yellow;">Mots de passe</label><br>
+           <input type="password" placeholder="Entrer votre mots de passe" style="height: 50px;
+           background-color: transparent;
+           border:  3px white solid;border-radius: 12px;margin-left: 100px;width: 300px;margin-top:-1px;"required><br><br>
+            <br><br><button type="submit" style="background-color: coral;font-size: 30px;height: 60px;width: 200px;margin-left: 150px;border-radius: 12px;margin-top: 20px;color: red;" id="ae">Inscription</button><br><br>
+             <a href="connexion.html" style="text-decoration: none;margin-left: 160px;font-size: 22px;color:white;">retour a connexion</a>
+                
+            </form>
+
+        </div>
+
+</body>
+</html>

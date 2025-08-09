@@ -1,0 +1,22 @@
+#background,body{
+    background-image: url(Is2it\ safe\ to\ fly\ on\ a\ Boeing\ \ c0rMn-ib0cu4dzSsBZtM.jpg);width: 100%;height: 100%;
+}
+
+#content{
+    background-color:transparent;width: 500px;height: 550px;
+    border: 5px white solid;
+    backdrop-filter: blur(3px);
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    margin-left: 400px;
+    padding-bottom: 50px;
+    border-bottom-right-radius: -8px;
+}
+#az{
+    margin-left: 150px;
+    color: green;
+}
+#ae:hover{
+    background-color: dodgerblue;
+
+}

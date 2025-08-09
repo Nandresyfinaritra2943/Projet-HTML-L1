@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nandresy</title>
+</head>
+<style>
+    body{
+        background-image: url(./image/sunset-5136129.jpg);  position: relative;  
+    }
+    a{
+        margin-left: 6px; text-decoration: none; font-size: 20px;
+    }
+    a:hover{
+        color:white ;
+    }
+    #nav{
+        background-color: cadetblue;
+    }
+    .metier{
+        font-size: 45px; 
+    }
+    .home_btn{
+        width: 215px; height: 70px; font-size: 27px; border-radius: 50px; border-color: red; box-shadow: 0px 0px 20px goldenrod;
+    }
+    .home_btn:hover{
+        color: beige; background-color: blue; box-shadow: 0px 0px 20px blueviolet; border-color: beige;
+    }
+    #prop{
+        display: flex;
+    }
+    #rond{
+        width: 90%;    border: 2px solid white; margin-left: 20px; padding: 27px; border-radius: 65px;
+    }
+    #rond::after{
+        /* backdrop-filter: blur(100%); */
+    }
+    #lire{
+        width: 170px; height: 45px;font-size: 20px; border-radius: 15px; box-shadow: 0 0 40px white;
+    }
+    #lire:hover{
+        background-color: springgreen; color: white; 
+    }
+    #blabla{
+        display: inline;
+    }
+    #dev{
+        width: 25%; display: inline-block; border: 3px solid white; margin-left: 50px; border-radius: 15px;
+    }
+    /* style pour mes derniers Projets */
+    #sary3{
+        display: inline;
+    }
+    #frame{
+        display: inline-block;margin-left: 15px;  
+    }  
+    #frame{
+   /* margin: 30px; */
+    margin-top: 60px;
+    box-shadow: 5px 5px 15px black;
+    position: relative;
+}
+#frame h1{
+    opacity: 0;
+    visibility: hidden;
+}
+#frame:hover h1{
+    opacity: 1;
+    visibility: visible;
+}
+.project_desc{
+    width: 400px;
+    box-sizing: border-box;
+    position: absolute;
+    padding: 5px;
+    color: white;
+    bottom: 0px;
+    text-align: center;
+    transition: .5s ease-out;
+}
+#frame:hover .project_desc{
+    border-image: fill 0 linear-gradient(#0001, #ff0000);
+    height: 200px;
+    bottom: 0px;
+    padding: 60px;
+    width: 400px;
+}  
+/* style pour contact */
+#rempir{
+    width: 470px; height: 53px; font-size: 17px; color: white; border-radius: 40px; margin-left: 20px;
+    background-color: transparent;
+}
+#aline{
+    display: inline;
+}
+.icon{
+    position: relative; display: inline-block;
+} 
+.icon img{
+    position: absolute; width: 30px;height: 30px; margin-left:450px;margin-top: 10px;
+}
+form textarea{
+    width: 820px;  
+    margin: 10px;
+    padding: 15px;  
+    background-color: transparent;
+    font-size: 18px;
+    color: white;
+    border-radius: 10px;
+}
+  
+/*#message{
+    width: 800px; height: 200px; background-color: transparent; font-size: 20px;color: white;
+}*/
+.text{
+    position: relative;
+}
+.text div{
+    position: absolute; width: 175px;height: 20px; margin-left: 400px; border-radius: 10px;
+    color:black;    background-color: white;
+}
+#btn{
+    width: 160px; height: 60px; font-size: 24px; border-radius: 20px;
+}
+#btn:hover{
+    background-color:cyan;box-shadow: 0 0 85px white;color: white;
+}
+</style>
+<body>
+
+    <!--  contenue de l'entete de navigation  -->
+    <div id="nav">
+        <table>
+            <tr>
+                <th>
+        <h1 style="margin-left: 75px;">  PortFolio  </h1>
+                </th>
+               <th>
+                    
+                    <table style="margin-left: 500px;">
+                        <tr>
+
+                   <td>   <a href="#Home">  Home </a>   </td>
+                   <td>  <a href="#A propos"> A propos </a>  </td>
+                   <td>  <a href="#service">  Service  </a> </td>
+                   <td>  <a href="#projet">  Projet  </a>  </td>
+                   <td>  <a href="#contact">  Contact </a>  </td>
+                
+                </tr>
+                </table>
+                 
+           </th>
+    </tr>
+        </table>
+    </div>
+    <br><br>
+    <a href="./tsaradia.html" style="color: white;font-size: 20px;text-decoration: none;margin-left: 50px;">Page d'acceuil</a>
+    <!--  fin de menu de navigation  -->
+
+    <!--  debut de la séction à propos  -->
+                    <br><br>
+    <section id="Home">
+        <div id="rond"> 
+            <div id="description" >
+                <h1 style="font-size: 40px; margin-top: 40px;font-weight: lighter;"> <b><i> Bonjour , <span style="color:fuchsia;font-weight: lighter;"> je suis <em style="color: tomato;">Nandresy</em> </span> </i>  </b> </h1>
+                <h1 class="metier"> Je suis <span style="color: tomato;"> <em>Développeur Application Web Mobile </em></span></h1>
+                <p> Premiere annee en parcours informatique general dans l Ecole National d Informatique (ENI) Fianarantsoa </p>
+            </div>
+            <div id="kisary2">
+                <i class="fa fa-facebook" aria-hidden="true"></i>
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+                <i class="fa fa-linkedin" aria-hidden="true"></i>
+                <i class="fa fa-github" aria-hidden="true"></i>
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </div>
+            <button type="submit" class="home_btn"> Télécharger </button>
+        </div>
+    </section>  <br><br><br><br><br><br><br>
+
+    <section id="A propos">
+        <div id="prop">
+            
+            <div id="sary" style="margin-left: 50px;">
+                <img src="./image/jan.jpg" alt="" height="360px" width="350px" style="border-radius: 500px;">
+            </div>
+
+            <div id="taralila" style="margin-left: 50px;">
+                <h1 style="font-size: 50px;">  A PROPOS DE <SPAN style="font-style: italic; color: red;">MOI</SPAN>  </h1>
+                <p style="font-size: 45px;">  <i> Développeur <span style="color: tomato;"> Application Web Mobile </span> </i>   </p>
+                <p>  Je suis étudiand dans l ' Ecole National d' Informatique Fianarantsoa . J' ai suivie le parcour en Informatique Général et des formations conçernant le développement des sites web   </p>
+            </div>
+
+        </div>
+    </section>
+    <br><br>
+    <!--  fin de la séction à propos  -->
+
+    <!--  début de la séction service  -->
+      <section id="service" style="text-align: center;">
+        <h1 style="font-size: 50px;">  MES <span style="color: orangered;"> SERVICES  </span>  </h1>
+        <div id="blabla">
+            <div id="dev">
+                <h2>  Développement Web  </h2>
+                <p>Integration de HyperTexte Markup Langage(HTML) <br> Cascading StyleSheet (CSS)</p>
+                <p id="ko" style="color: transparent;"> Javascript(JS) <br> Python</p>
+ <br><br>
+                <button type="submit" id="lire" onclick="touch()"> Lire Plus</button>     <br><br>
+                
+            </div>
+            <div id="dev">
+                <h2>  Développement Application </h2>
+                <p>Programmation Orrionte Objet(POO) <BR> Connaissance de base sur qt creator  </p>
+                <p id="io" style="color: transparent;"> Gestion de base de donnee <br> métrise de SQL </p>
+                <br><br>
+                <button type="submit" id="lire" onclick="touct()"> Lire Plus</button>     <br><br>
+
+            </div>
+            <div id="dev">
+                <h2>  UI/UX Design <br><br> </h2>
+                <p>Bonne maitrise de CSS <br> Utilisation de framework bootstrap</p>
+                <p id="ie" style="color: transparent;"> Connaissance un peu de materialize <br> esprit competitif </p>
+                <br><br>
+                <button type="submit" id="lire" onclick="toucp()"> Lire Plus</button>     <br><br>
+            </div>
+        </div>
+      </section>    <br><br><br><br><br><br>
+
+      <!-- debut de la section projet -->
+       <section id="projet" style="text-align: center;">
+        
+            <h2 style="font-size: 50px;"> MES DERNIERS <span style="color: tomato;">  PROJETS   </span> </h2>
+            
+            <div id="sary3">
+                <div id="frame">
+                    <img src="./monportfolio-master/monportfolio-master/images/web-design.jpeg" alt="" width="400px" height="300px">
+                    <div class="project_desc">
+                        <h1>Web Design</h1>
+                    </div>
+                </div>
+                <div id="frame">
+                    <img src="./monportfolio-master/monportfolio-master/images/ios-mobile-app.png" alt="" width="400px" height="300px">
+                    <div class="project_desc">
+                        <h1>Application Mobile</h1>
+                    </div>
+                </div>
+                <div id="frame">
+                    <img src="./monportfolio-master/monportfolio-master/images/site-portfolio.jpg" alt="" width="400px" height="300px">
+                    <div class="project_desc">
+                        <h1>Portefolio</h1>
+                    </div>
+                </div>
+            </div>
+        
+       </section>
+       <script>
+        function touch(){
+
+            document.getElementById("ko").style.color="black";
+        }
+        function touct(){
+
+document.getElementById("io").style.color="black";
+}
+function toucp(){
+
+document.getElementById("ie").style.color="black";
+}
+       </script>
+       <!--  fin de la séction projet   -->
+
+       <!--  début de la séction conatcter   -->
+
+       <section id="contact" style="text-align: center;">
+
+        <h1 style="font-size: 50px;"> CONTACTEZ- <span style="color: tomato;">MOI</span> </h1>
+        <form>
+            <div id="aline">
+                <div class="icon">
+                    <img src="./image/login.png" alt="">
+                    <input type="text" id="rempir" placeholder="&nbsp;&nbsp;&nbsp;&nbsp;Entrer votre nom et prénom" required>
+                </div>
+                <div class="icon">
+                    <img src="./image/flat_email.png" alt="" width="40px" height="40px">
+                    <input type="text" id="rempir" placeholder="&nbsp;&nbsp;&nbsp;&nbsp;Entrer votre email" required>  
+                </div>
+            </div>
+        
+           <br> <br>
+           <div class="icon">
+                 <img src="./image/24px-Circle-icons-phone.png" alt="" width="40px" height="40px">
+                 <input type="number" id="rempir" placeholder="&nbsp;&nbsp;&nbsp;&nbsp;Entrer voter numéro de téléphone" required>
+           </div>
+           <div class="icon">
+                <img src="./image/24.1 steps-icon-2.png.png" alt="">
+                <input type="text" id="rempir" placeholder="&nbsp;&nbsp;&nbsp;&nbsp;Entrer votre sujet" required>
+           </div>
+           <br><br><br>
+           <div class="text">
+            <div class="msg">Taper votre message</div>
+            <textarea id="message" rows="5"></textarea>
+           </div>
+            <br><br><br>
+            <button type="submit" id="btn"> Envoyez </button>
+        </form>
+       </section>
+       <br> <br>
+       <!--  fin de la séction contacter   -->
+         <a href="./tsaradia.html" ><img src="./Arrow Font Awesome Computer Ic hYnBZ--x8oTsyKyyzV9M.png" alt="" style="width: 80px;margin-left: 600px;border-radius: 200px;font-size: 15px;">Retour</a> 
+</body>
+</html>

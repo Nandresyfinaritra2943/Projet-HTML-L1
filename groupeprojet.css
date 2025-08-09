@@ -1,0 +1,99 @@
+head{
+font-size: larger;
+font-style: italic;
+color: aqua;
+
+
+
+}
+#background,body{
+font-style:inherit;
+background-color:cadetblue;
+
+
+
+
+}
+#content{
+background-image: url(./avion2.jpg);
+height: 600px;width: 600px;
+margin-top: -400px;
+border-radius: 12px;
+
+
+}
+.moi{
+color: lightblue;
+font-style: italic;
+padding-top: 3vh;
+
+
+}
+
+#to{
+color:cadetblue;
+margin-top: 3vh;
+padding-top: 3vh;
+font-size: 45px;
+
+}
+.mo{
+
+    font-style: italic;
+    margin-top: 2vh;
+}
+#toi{
+background-color: darkcyan;background-size: contain;
+margin-top: 4vh;
+
+}
+h1{
+color:lavender;
+font-style: italic;
+
+
+}
+#content2{
+margin-bottom: 60px;
+background-color:teal;
+height: 1700px;width: 700px;
+border-radius: 12px;
+padding-top: 11px;
+margin-top: 100px;
+}
+#par{
+font-size: 16px;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+color:silver;
+
+
+}
+#ligne{
+text-underline-offset: 12px;
+
+
+}
+#europa{
+    margin-left: 30px;
+    border-image: 12px;
+}
+
+#america{
+    margin-left: 30px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+#asia{
+    margin-bottom: 12px;
+
+}
+
+#image{
+    background-image: url(./avion1.jpg);height: 600px;
+    margin-top: 80px;
+    border-radius: 12px;
+}
+#grand{
+    font-size: 50px;
+
+}
